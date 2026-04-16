@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ProjectManagement.API/ProjectManagement.API.csproj" />
+  <Project Path="ProjectManagement.Business/ProjectManagement.Business.csproj" />
+  <Project Path="ProjectManagement.Data/ProjectManagement.Data.csproj" />
+</Solution>
